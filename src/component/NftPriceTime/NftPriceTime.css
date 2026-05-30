@@ -1,0 +1,21 @@
+.nft-price-time{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-top:24px;
+    font-size:16px;
+}
+.nft-price{
+    color: #00fff8;
+    display:flex;
+    align-items:center;
+    gap:8px;
+    font-weight:600;
+}
+.nft-time{
+    color: #8bacd9;
+    display:flex;
+    align-items:center;
+    gap:8px;
+    font-weight:400;
+}

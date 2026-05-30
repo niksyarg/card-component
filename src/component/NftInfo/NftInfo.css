@@ -1,0 +1,20 @@
+.nft-info-blank{
+    margin-top: 24px;
+}
+.nft-info-title{
+    font-size: 22px;
+    font-weight: 600;
+    color: #ffffff;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+.nft-info-title:hover{
+    color: #00fff8;
+}
+.nft-info-description{
+    font-size: 16px;
+    font-weight: 300;
+    color: #8bacd9;
+    margin-top: 16px;
+    line-height: 1.5;
+}

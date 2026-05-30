@@ -1,0 +1,23 @@
+.nft-author-blank{
+    display:flex;
+    align-items:center;
+    gap:16px;
+}
+.nft-author-avatar{
+    width: 33px;
+    height: 33px;
+    border: 1px solid #ffffff;
+    border-radius: 50%;
+}
+.nft-author-text{
+    font-size: 15px;
+    color: #8bacd9;
+}
+.nft-author-name{
+    color: #ffffff;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+.nft-author-name:hover{
+    color: #00fff8;
+}
